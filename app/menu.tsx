@@ -1,33 +1,51 @@
 import Link from "next/link";
-//import Image from "next/image";
-
 
 export default function Menu() {
-  
   return (
-    <div className="flex flex-row ">
+    <div className="fixed top-0 left-0 w-full z-50 bg-transparent">
+      <div className="flex flex-row items-center px-6 py-4">
 
-      <header className="flex flex-1 h-15">
-        
-        <div className="flex justify-center md:justify-end items-center w-full">
-          <p className="font-bold text-sm md:text-2xl">logo</p>
-        </div>
+        <header className="flex flex-2">
+          <div className="flex justify-center md:justify-center items-center w-full">
+            <p className="font-bold text-sm md:text-4xl text-white drop-shadow">
+              👊 Bud & Terence
+            </p>
+          </div>
+        </header>
 
-      </header>
+        <nav className="flex-3 flex justify-end items-center">
+          <ul className="flex space-x-3 md:space-x-10">
+            <li>
+              <Link
+                href="/"
+                className="hover:text-red-800 text-white font-bold text-sm md:text-2xl drop-shadow"
+              >
+                Le duo
+              </Link>
+            </li>
+            <li>
+              <Link
+                href="/terence"
+                className="hover:text-red-800 text-white font-bold text-sm md:text-2xl drop-shadow"
+              >
+                Terence Hill
+              </Link>
+            </li>
+            <li>
+              <Link
+                href="/bud"
+                className="hover:text-red-800 text-white font-bold text-sm md:text-2xl drop-shadow"
+              >
+                Bud Spencer
+              </Link>
+            </li>
+          </ul>
+        </nav>
 
-
-      <nav className="flex-3 flex justify-end items-center">
-        <ul className="flex space-x-3 md:space-x-10">
-          <li><Link href="/" className="hover:text-red-800 text-[#000000] font-sans font-bold text-sm md:text-2xl">menu 1</Link></li>
-          <li><Link href="/" className="hover:text-red-800 text-[#000000] font-sans font-bold text-sm md:text-2xl">menu 2</Link></li>
-          <li><Link href="/" className="hover:text-red-800 text-[#000000] font-sans font-bold text-sm md:text-2xl">menu 3</Link></li>
-        </ul>
-      </nav>
-
-      <div className="flex flex-1"></div>
-      
+        <div className="flex flex-1"></div>
+      </div>
     </div>
   );
 }
 
-{/*bg-linear-to-b from-[#f5bd79] to-[#fff3e4] */}
+

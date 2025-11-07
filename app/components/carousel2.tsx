@@ -28,22 +28,22 @@ export default function CarouselNetflix({ items }: { items: CarouselItem[] }) {
     const scrollNext = () => emblaApi && emblaApi.scrollNext();
     const scrollTo = (index: number) => emblaApi && emblaApi.scrollTo(index);
 
-    const onSelect = () => {
+    const onSelect = useCallback(() => {
         if (!emblaApi) return;
         setSelectedIndex(emblaApi.selectedScrollSnap());
-    };
+    }, [emblaApi]);
 
     useEffect(() => {
         if (!emblaApi) return;
         setScrollSnaps(emblaApi.scrollSnapList());
         onSelect();
         emblaApi.on("select", onSelect);
-    }, [emblaApi]);
+    }, [emblaApi, onSelect]);
 
 
   return (
     <div
-      className="relative overflow-hidden group"
+      className="relative overflow-hidden group border-3 border-white"
       onMouseEnter={() => autoplay.current.stop()}
       onMouseLeave={() => autoplay.current.reset()}
     >

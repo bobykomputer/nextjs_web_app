@@ -24,3 +24,7 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }*/
+
+.textombre {
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
