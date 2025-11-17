@@ -20,11 +20,11 @@ export default function Home() {
         
       
 
-      <div className="max-w-md mx-auto py-10">
+      <div className="max-w-5xl mx-auto py-10">
         <Carousel items={bootstrap} />
       </div>
 
-      <p className="text-center text-2xl font-bold textombre">Terence Hill et Bud Spencer presentation.</p>
+      <p className="text-center text-2xl font-bold textombre">Terence Hill et Bud Spencer dans Trinita.</p>
 
       <div style={{ height: '400vh' }} /> {/* pour permettre le scroll et tester */}
 

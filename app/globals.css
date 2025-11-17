@@ -1,5 +1,14 @@
 @import "tailwindcss";
 
+:root {
+  --sand: #d7b894;
+  --dust: #b5906c;
+  --wood: #5a3f29;
+  --sky: #d8e6f5;
+  --shadow: rgba(0, 0, 0, 0.25);
+}
+
+
 /*:root {
   --background: #ffffff;
   --foreground: #171717;
@@ -24,6 +33,26 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }*/
+
+/*body {
+  cursor: url('/crosshair.png') 24 24, auto;
+}*/
+
+/* Par défaut, viseur simple */
+body {
+  cursor: crosshair;
+}
+
+/* Curseur personnalisé pour les éléments interactifs */
+button,
+a,
+[role="button"],
+.carousel-item,
+.carousel-control-prev,
+.carousel-control-next {
+  cursor: url('/crosshair.png') 24 24, crosshair !important;
+}
+
 
 .textombre {
   text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);

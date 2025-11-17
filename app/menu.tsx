@@ -39,6 +39,14 @@ export default function Menu() {
                 Bud Spencer
               </Link>
             </li>
+            <li>
+              <Link
+                href="/contact"
+                className="hover:text-red-800 text-white font-bold text-sm md:text-2xl drop-shadow"
+              >
+                Contact
+              </Link>
+            </li>
           </ul>
         </nav>
 
