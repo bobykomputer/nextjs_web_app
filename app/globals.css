@@ -8,36 +8,6 @@
   --shadow: rgba(0, 0, 0, 0.25);
 }
 
-
-/*:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
-}*/
-
-/*body {
-  cursor: url('/crosshair.png') 24 24, auto;
-}*/
-
 /* Par défaut, viseur simple */
 body {
   cursor: crosshair;
@@ -50,7 +20,7 @@ a,
 .carousel-item,
 .carousel-control-prev,
 .carousel-control-next {
-  cursor: url('/crosshair.png') 24 24, crosshair !important;
+  cursor: url('/nextjs/crosshair.png') 24 24, crosshair !important;
 }
 
 

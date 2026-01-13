@@ -6,25 +6,25 @@
             "id": 1,
             "title": "Photography",
             "body": "Bootstrap Carousel Example",
-            "imageUrl": "/carousel/trinita.png"
+            "imageUrl": "/nextjs/carousel/trinita.jpg"
           },
           {
             "id": 2,
             "title": "City Views",
             "body": "Bootstrap Carousel Example",
-            "imageUrl": "/carousel/trinita2.png"
+            "imageUrl": "/nextjs/carousel/trinita2.jpg"
           },
           {
             "id": 3,
             "title": "Wild Life",
             "body": "Bootstrap Carousel Example",
-            "imageUrl": "/carousel/trinita3.png"
+            "imageUrl": "/nextjs/carousel/trinita3.jpg"
           },
           {
             "id": 4,
             "title": "Foods and Culture",
             "body": "Bootstrap Carousel Example",
-            "imageUrl": "/carousel/trinita5.png"
+            "imageUrl": "/nextjs/carousel/trinita5.jpg"
           }
         ]
       }

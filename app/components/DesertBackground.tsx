@@ -16,7 +16,7 @@ export default function DesertBackground({ intensity = 300 }: Props) {
     <motion.div
       style={{
         y, // framer-motion utilise y pour translateY
-        backgroundImage: "url('/assets/desert.jpg')",
+        backgroundImage: "url('/nextjs/assets/desert.jpg')",
         backgroundSize: 'cover',
         backgroundPosition: 'center',
       }}
