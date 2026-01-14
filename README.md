@@ -49,8 +49,8 @@ une application moderne côté frontend, tout en approfondissant mes compétence
 ## 🚀 Installation et lancement en local
 
 ```bash
-git clone https://github.com/TON_PSEUDO/nom-du-repo.git
-cd nom-du-repo
+git clone https://github.com/bobykomputer/nextjs_web_app
+cd nextjs_web_app
 npm install
 npm run dev
 ```
