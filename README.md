@@ -1,36 +1,67 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Projet Next.js – Application Web
 
-## Getting Started
+Application web développée avec **Next.js** dans le cadre d’un projet personnel.  
+L’objectif est de démontrer la capacité à concevoir, structurer et faire évoluer
+une application moderne côté frontend, tout en approfondissant mes compétences en React à travers l’utilisation de Next.js.
 
-First, run the development server:
+🌐 Démo en ligne :  
+[https://www.bobytechnique.ovh/nextjs/](https://www.bobytechnique.ovh/nextjs/)
+
+---
+
+## 🎯 Objectifs du projet
+
+- Approfondir mes compétences en React et apprendre à structurer une application avec Next.js
+- Mettre en place un routing clair et maintenable
+- Structurer le code de façon lisible et évolutive
+- Déployer une application web fonctionnelle et responsive
+
+---
+
+## 🛠️ Technologies utilisées
+
+- **Next.js**
+- **React**
+- **JavaScript (ES6+)**
+- **Tailwind CSS**
+- **Node.js**
+- **Linux (Ubuntu)**
+
+---
+
+## 📂 Fonctionnalités principales
+
+- Routing avec Next.js
+- Composants réutilisables
+- Organisation claire du projet
+- Interface responsive
+- Déploiement web fonctionnel
+
+---
+
+## Prérequis
+
+- Node.js **v22.20.0**  
+- npm
+
+---
+
+## 🚀 Installation et lancement en local
 
 ```bash
+git clone https://github.com/TON_PSEUDO/nom-du-repo.git
+cd nom-du-repo
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 📄 Licence
 
-## Learn More
+Le code source de ce projet est distribué sous licence **MIT**.
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+⚠️ **Attention** :
+Les images, visuels, logos et contenus graphiques présents dans ce projet
+ne sont **pas libres de droits** et ne sont **pas couverts par la licence MIT**.
+Toute réutilisation de ces éléments est interdite sans autorisation préalable.
